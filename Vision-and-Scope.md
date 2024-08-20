@@ -31,8 +31,8 @@ SurveyMonkey has even poll question types similar to Google Forms and better for
 but it is a commercial product with limits on free forms, 
 including limit on the number of survey items and number of responses.
 The survey creator can limit the total number of responses,
-IP addresses of allow respondants, or create a password (one password
-used by everyone) to limit respondants, but no way to limit based
+IP addresses of allow respondents, or create a password (one password
+used by everyone) to limit respondents, but no way to limit based
 on domain or individual identity. 
 
 ### Stakeholders and Their Interests
@@ -41,7 +41,7 @@ on domain or individual identity.
 |:------------|:--------------------------------------------------|
 | Event Organizer | Easy way to get custom user feedback on an event.    |
 | Student Groups  | Query members' preferences or opinions, see ongoing results.  |
-| Poll Respondant | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
+| Poll Respondent | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
 | Event Participant | See how everyone responds to a poll about the event. |
 
 
@@ -62,7 +62,7 @@ of a poll or survey.
 ## Additional Detail
 
 The opening and closing dates for each poll/survey question are optional.  
-A question is not visible to web visiters before the opening date,
+A question is not visible to web visitors before the opening date,
 and responding or modifying an existing response is not allowed after
 the closing date, but the poll/survey and results can be 
 viewed after the closing date.
@@ -78,7 +78,7 @@ Two such products are:
 
 ## Main Features
 
-1. Poll or survey questions have multiple choices where the respondant chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
+1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
 2. Authenticated users can submit a response to any poll question during the polling period.
 3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
 4. No responses or change to a response are allowed after a poll's end date.
