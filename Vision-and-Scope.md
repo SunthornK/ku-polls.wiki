@@ -103,6 +103,3 @@ These features will not be in the initial release, but may be added to future re
    - a data import function that can import user data from a JSON or CSV file
 
 
-## References
-
-1. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
