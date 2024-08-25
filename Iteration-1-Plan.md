@@ -1,4 +1,3 @@
-# Iteration 1 Plan
 
 ## Goal for the Iteration:
 To implement the basic functionality of the polling application as outlined in the Django tutorial. 
