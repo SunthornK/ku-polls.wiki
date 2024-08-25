@@ -7,3 +7,4 @@ This Wiki contains all the project documents and design details for the KU Polls
 - [Vision and Scope](Vision%20and%20Scope)
 - [Requirements](Requirements)
 - [Project Plan](Project%20Plan)
+- [Iteration 1 Plan](Iteration%201%20Plan)
