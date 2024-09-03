@@ -1,3 +1,6 @@
+## Iteration 1 Domain Model
+<img width="697" alt="image" src="https://github.com/user-attachments/assets/d8bde84f-b0a3-4bcd-b0ac-42fd97673626">
+ 
 ## Iteration 3 Domain Model
 
 The domain model includes 4 key classes:Poll, Choice, Votes and User
