@@ -4,7 +4,7 @@ The domain model includes 4 key classes:Poll, Choice, Votes and User
 - Choice represents each option in a poll.
 - Vote records each user’s vote for a choice.
 - User represents the individual casting the vote.
-<img width="762" alt="image" src="https://github.com/user-attachments/assets/6cbf1601-44bb-4454-b623-8eda23dab946">
+<img width="627" alt="image" src="https://github.com/user-attachments/assets/303e1794-8ab6-429a-8369-1db3312741e6">
 
 ```python
 def votes(choice: Choice) -> int:
