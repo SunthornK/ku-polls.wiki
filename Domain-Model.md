@@ -1,1 +1,13 @@
-place holder
+## Iteration 3 Domain Model
+
+The domain model includes 4 key classes:Poll, Choice, Votes and User
+- Choice represents each option in a poll.
+- Vote records each user’s vote for a choice.
+- User represents the individual casting the vote.
+<img width="762" alt="image" src="https://github.com/user-attachments/assets/6cbf1601-44bb-4454-b623-8eda23dab946">
+
+```
+def votes(choice: Choice) -> int:
+    """Return the total number of votes for a choice."""
+    return Vote.objects.filter(choice=choice).count()
+```
