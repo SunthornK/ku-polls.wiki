@@ -7,6 +7,8 @@ This Wiki contains all the project documents and design details for the KU Polls
 - [Vision and Scope](Vision%20and%20Scope)
 - [Requirements](Requirements)
 - [Project Plan](Project%20Plan)
+- [Domain Model](Domain%20Model)
+
 ## Links to Iteration Plans
 - Iteration 1 [Plan](Iteration%201%20Plan) and [Task Board](https://github.com/users/SunthornK/projects/1/views/1)
 - Iteration 2 [Plan](Iteration%202%20Plan) and [Task Board](https://github.com/users/SunthornK/projects/1/views/3)
