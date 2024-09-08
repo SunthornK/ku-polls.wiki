@@ -14,7 +14,6 @@
 - **One Vote Per User**: Ensure each user can only vote once per poll, and can change their vote during the voting period.
 - **Show Previous Vote**: Display the user's previous vote when they revisit a poll.
 - **UI Consistency**: Create a base template for consistent navigation links across all pages.
-- 
 
 ## Acceptance Criteria:
 - **Functionality**:
