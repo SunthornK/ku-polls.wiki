@@ -12,6 +12,8 @@
    9. The application will be portable with a simple installation procedure.
   10. Redirect users to the polls index page with an error message if they try to vote outside the allowed period.
   11. Each users cannot vote more than once per poll.
+  12. After submitting a vote, a confirmation message is displayed on the results page, indicating the vote has been recorded.
+  13. Use Django Messages Middleware to display user feedback, such as confirmation of vote submission and error messages.
 
 
 ## Nonfunctional Requirements
