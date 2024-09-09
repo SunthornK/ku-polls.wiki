@@ -20,4 +20,5 @@
 
 7. **Load Initial Data:**
    ```bash
-   python manage.py loaddata data/polls-v2.json.
+   python manage.py loaddata data/polls-v3.json
+   python manage.py loaddata data/users.json
